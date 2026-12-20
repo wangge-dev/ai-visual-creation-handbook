@@ -161,6 +161,12 @@ File → Save as PSD保存 `JB01_scene_v01.psd`，再用File → Export As → J
 | 标题被水果挡住 | 只调整背景道具或标题区，不重新画商品 |
 | 手机预览字太小 | 缩短标题，扩大文字，移走次要说明 |
 
+### 拓展练习：把同一份商品底图交给门店印刷
+
+模拟门店换菜单。用商家授权的商品照片，把背景和商品分层。先做竖版构图，给品名和价格保留空白，输出仍以实拍为商品外形的依据。将商家签字确认的文案排到文字层，按约定纸张尺寸和出血导出一张打印预览。手机上的裁切和印刷成品分别核查。
+
+把成品和原图在同一尺度对比。商品轮廓或包装文字失真时，用原照片重新合成；文字区被遮挡时，改构图或字号，不让生成工具补写价格。[中文品牌工作室图文示例](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx)由示例平台 Ace Data Cloud 团队提供，订单均为教学算例。本小节仅静态核查，尚未执行实际生图、印刷或平台上传。
+
 接着做[一套商品图](https://wangge-dev.github.io/ai-visual-creation-handbook/#%E8%A1%A5%E5%85%85-image-set)。需要改写同类场景时查[P01完整模板](https://wangge-dev.github.io/ai-visual-creation-handbook/#%E8%A1%A5%E5%85%85-P01)；本页的两条提示词已经可以直接复制，不必先跳到模板页才能开始。
 
 ## 参考图与文件角色，上传之前先分清
